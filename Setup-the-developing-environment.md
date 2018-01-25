@@ -11,7 +11,9 @@ To setup, follow these instructions:
 
 
 IDE:
-1. Using sublime text
+2 options:
+I. USING SUBLIME TEXT
+1. Download sublime text 3 from the following URL: https://www.sublimetext.com/3
 2. Open Sublime text and hit Ctr + Shift + P then type "Install package"
 3. Then type: "Typescript" and wait for the installation to complete then restart Sublime text.
 4. Repeat step 2 and 3 to install Typescript autocomplete
@@ -39,6 +41,10 @@ IDE:
      "jasmine": {}
   }
 }
+
+
+II. USING VS CODE
+Download VS Code from the following URL: https://code.visualstudio.com/docs/?dv=win
 
 
 
