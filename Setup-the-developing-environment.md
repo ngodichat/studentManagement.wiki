@@ -43,7 +43,7 @@ I. USING SUBLIME TEXT
 }
 
 
-II. USING VS CODE
+II. USING VS CODE (prefer option)
 Download VS Code from the following URL: https://code.visualstudio.com/docs/?dv=win
 
 

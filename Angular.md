@@ -51,3 +51,18 @@ Fundamentals of TypeScript and OOP:
 		console.log("Final:" + i);// this will print 5 in JavaScript but it is not what we want. If we using 'let' instead of 'var' it will issue an error at compile time
 	}
 - We can use type annotation to set the data type to the variable if we don't know the initial value of the variable by using the syntax: let x:number (or boolean, string, any, number[])
+
+- To create a new component for the project, the best way is to use the cli command: ng g c component_name.
+
+- Directives: 
+	+ We use directives to manipulate the DOM
+- Property binding:
+	+ We can bind the property of the component to the attribute of the DOM element. For example:
+		<h2 [textContent]='title'></h2> // title is the propery of component; textContent is the attribute of the DOM, not HTML
+		<img [src]='imgUrl'/> // this is the prefer way of the same declare: <img src={{imgUrl}} /> //{{}} is string interpolation technique and should be used to inject string only
+	+ To bind with the attribute of the HTML element instead of DOM element (since some attributes are available in HTML but not in DOM and vice versa, for example the "colspan" is a valid attribute in HTML but not in DOM), we must add 'attr.' before the attribute name. For example:
+		<td>
+			<tr [attr.colspan]='colSpan'> </tr>
+		</td>
+- Adding boostraps to Angular app:
+	+ Install boostrap using npm: npm install bootstrap --save    // the flag --save is used to add bootstrap as dependencies in package.json. The benefit of adding this to package.json is when other user pull the source code from the repo and use npm install, it will look into the package.json to install only necessary packages.
