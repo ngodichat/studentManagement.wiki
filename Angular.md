@@ -56,6 +56,17 @@ Fundamentals of TypeScript and OOP:
 
 - Directives: 
 	+ We use directives to manipulate the DOM
+	+ There are 2 types of directives: structural and attribute. The structural directives are used to modify the structure of the DOM while the attribute directives are used to modify the attributes of DOM elements
+	+ ngIf is used to change the structure of the DOM
+		+ instead of repeating multple ngIf, we can use ng-template with the hashtag to create the branches. For example:
+		`
+		<div *ngIf="text.length>0; else noText">
+			Text length is {{text.length}}
+		</div>
+		<ng-template #noText>
+			There is no text entered
+		</ng-template>
+		`
 - Property binding:
 	+ We can bind the property of the component to the attribute of the DOM element. For example:
 		<h2 [textContent]='title'></h2> // title is the propery of component; textContent is the attribute of the DOM, not HTML
@@ -66,3 +77,22 @@ Fundamentals of TypeScript and OOP:
 		</td>
 - Adding boostraps to Angular app:
 	+ Install boostrap using npm: npm install bootstrap --save    // the flag --save is used to add bootstrap as dependencies in package.json. The benefit of adding this to package.json is when other user pull the source code from the repo and use npm install, it will look into the package.json to install only necessary packages.
+
+- Style binding
+	+ To find all the properties then search GG for "DOM style object properties"
+	+ Example: <button [style.backgroundColor]='isActive? 'blue' : 'white'></button>
+- Event binding:
+	+ Example: <button (click)="onSave()"></button>
+	+ We see that: instead of using square brackets, we use parentheses
+	+ To get the event object, we will set the $event as the parameter of the method.
+	+ Event Bubbling: is when the event keeps bubbling to the father of the DOM tree. For example, if the button is wrapped in a div, the event will be fired in the button, then bubble up to the div. To stop the Event bubbling, we call "$event.stopPropagation();"
+
+- Event filtering:
+	+ instead of catching the keyCode of the $event, we can add the filter right from the event. For example: <button (keyup.enter) = "onKeyEnter()"></button>
+
+- Template variables
+	+ We can set a name for an element using # symbol
+	+ For example: <input #email (keyup.enter)="onEnter(email.value)"></input>
+
+- Two way binding:
+	+ 
