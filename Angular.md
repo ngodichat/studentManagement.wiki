@@ -42,7 +42,7 @@ Fundamentals of TypeScript and OOP:
 - It needs to be transpile to Javascript so browser can understand
 - In typescript we can declare a variable in 2 different ways:	
 	+ using the 'var' keyword or using the 'let' keyword. The problem with using the 'var' keyword is that unlike other programming language like C, C++, Java, when we use 'var' to declare a variable, it will be available to the nearest function. For example:
-
+	```
 	function doSth(){
 		for(var i=0; i<5; i++){
 			console.log(i);
@@ -50,6 +50,7 @@ Fundamentals of TypeScript and OOP:
 
 		console.log("Final:" + i);// this will print 5 in JavaScript but it is not what we want. If we using 'let' instead of 'var' it will issue an error at compile time
 	}
+	```
 - We can use type annotation to set the data type to the variable if we don't know the initial value of the variable by using the syntax: let x:number (or boolean, string, any, number[])
 
 - To create a new component for the project, the best way is to use the cli command: ng g c component_name.
@@ -59,14 +60,14 @@ Fundamentals of TypeScript and OOP:
 	+ There are 2 types of directives: structural and attribute. The structural directives are used to modify the structure of the DOM while the attribute directives are used to modify the attributes of DOM elements
 	+ ngIf is used to change the structure of the DOM
 		+ instead of repeating multple ngIf, we can use ng-template with the hashtag to create the branches. For example:
-		`
+		```
 		<div *ngIf="text.length>0; else noText">
 			Text length is {{text.length}}
 		</div>
 		<ng-template #noText>
 			There is no text entered
 		</ng-template>
-		`
+		```
 - Property binding:
 	+ We can bind the property of the component to the attribute of the DOM element. For example:
 		<h2 [textContent]='title'></h2> // title is the propery of component; textContent is the attribute of the DOM, not HTML
