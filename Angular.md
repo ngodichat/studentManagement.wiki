@@ -61,21 +61,27 @@ Fundamentals of TypeScript and OOP:
 	+ ngIf is used to change the structure of the DOM
 		+ instead of repeating multple ngIf, we can use ng-template with the hashtag to create the branches. For example:
 		```
-		<div *ngIf="text.length>0; else noText">
-			Text length is {{text.length}}
+		<div *ngIf="text.length>0; then withText else noText">
 		</div>
+		<ng-template #withText>
+			Text length is {{text.length}}
+		</ng-template>
 		<ng-template #noText>
 			There is no text entered
 		</ng-template>
 		```
 - Property binding:
 	+ We can bind the property of the component to the attribute of the DOM element. For example:
+		```
 		<h2 [textContent]='title'></h2> // title is the propery of component; textContent is the attribute of the DOM, not HTML
 		<img [src]='imgUrl'/> // this is the prefer way of the same declare: <img src={{imgUrl}} /> //{{}} is string interpolation technique and should be used to inject string only
+		```
 	+ To bind with the attribute of the HTML element instead of DOM element (since some attributes are available in HTML but not in DOM and vice versa, for example the "colspan" is a valid attribute in HTML but not in DOM), we must add 'attr.' before the attribute name. For example:
+		```
 		<td>
 			<tr [attr.colspan]='colSpan'> </tr>
 		</td>
+		```
 - Adding boostraps to Angular app:
 	+ Install boostrap using npm: npm install bootstrap --save    // the flag --save is used to add bootstrap as dependencies in package.json. The benefit of adding this to package.json is when other user pull the source code from the repo and use npm install, it will look into the package.json to install only necessary packages.
 
