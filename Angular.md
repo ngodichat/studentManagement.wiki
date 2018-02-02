@@ -1,7 +1,7 @@
 The content of this page is written based on the book "Switching to Angular 3rd edition"
 Useful links:
-https://www.youtube.com/watch?v=k5E2AVpwsko
-
+https://www.youtube.com/watch?v=k5E2AVpwsko  
+About the structure of Angular: https://angular.io/guide/architecture
 
 On the internet, often AngularJS and Angular 1 are used interchangeably to refer to the AngularJS framework. This misconception makes AngularJS experts confused about the Angular versioning. In fact, Angular and AngularJS refers to different framework. AngularJS is the predecessor of Angular.
 
@@ -53,9 +53,11 @@ Fundamentals of TypeScript and OOP:
 	```
 - We can use type annotation to set the data type to the variable if we don't know the initial value of the variable by using the syntax: let x:number (or boolean, string, any, number[])
 
-- To create a new component for the project, the best way is to use the cli command: ng g c component_name.
+## Components
+- To create a new component for the project, the best way is to use the cli command: 
+> ng g c component_name.
 
-- Directives: 
+## Directives: 
 	+ We use directives to manipulate the DOM
 	+ There are 2 types of directives: structural and attribute. The structural directives are used to modify the structure of the DOM while the attribute directives are used to modify the attributes of DOM elements
 	+ ngIf is used to change the structure of the DOM
