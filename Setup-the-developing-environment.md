@@ -4,10 +4,14 @@ This web app is developed using the following technologies:
 
 To setup, follow these instructions:
 1. Install NodeJS from the link: https://nodejs.org/en/download/
-2. Clone the Angular repo: https://github.com/angular/angular-cli
-3. Open the cmd window in the Angular repo folder and run the following command: npm install
-4. In the cmd window, type the following command to instal CLI: npm install -g @angular/cli. After that, type "ng -v" to check if the installation succeeded.
-5. Install the typescript using the command "npm install -g typescript". Using "tsc -v" to see the version of typescript
+2. Using the following command to install necessary packages:
+> npm install angular@latest  
+> npm install -g @angular/cli@latest  
+> npm install -g typescript@^2.6  
+> npm install -g @angular/animations  
+> ... //Install all necessary packages
+3. After that, you can create a new project using the following command:
+> ng new project_name
 
 
 ## IDE
