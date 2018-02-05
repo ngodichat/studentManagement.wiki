@@ -14,6 +14,9 @@ To setup, follow these instructions:
 > ng new project_name
 
 
+## Auto Generator  
+https://github.com/ericmdantas/generator-ng-fullstack  
+
 ## IDE
 2 options:
 ### I. USING SUBLIME TEXT
