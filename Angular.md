@@ -103,5 +103,53 @@ Fundamentals of TypeScript and OOP:
 	+ We can set a name for an element using # symbol
 	+ For example: <input #email (keyup.enter)="onEnter(email.value)"></input>
 
-- Two way binding:
-	+ 
+## Routing
+- We can use Router to navigate in our application
+- 3 steps to implementing navigation:
+	+ configure the routes
+	+ add a router outlet
+	+ add links
+- Configure the routes:
+	+ Import RouterModule in app.module.ts file:
+	> import { RouterModule} from "@angular/router";  
+	``` 
+	imports: [RouterModule.forRoot([
+		{ 
+			path: '',
+			component: HomeComponent	
+		}
+		{
+			path: 'students',
+			component: StudentListComponent
+		}
+		{
+			path: '**',
+			component: NotFoundComponent
+		}
+	])]
+	```
+- Router Outlet:  
+	+ add the following lines of code into app.component.html:  
+	> <router-outlet></router-outlet>
+
+
+## Consuming HTTP services
+- We might need a lite-weight server to serve the data for the Angular app.  
+- Open: http://jsonplaceholder.typicode.com to get a fake back-end http server  
+- To user http services, we need to import HttpClientModule from "@angular/common/http" in the app.module.ts file
+- We use the following command to get the data:  
+```
+  ...
+  studentDataUrl = "assets/data.json";
+
+  constructor(private http: HttpClient) {
+    this.getStudentData().subscribe(data => {
+      console.log(data);
+    });
+  }
+
+  getStudentData() {
+    return this.http.get(this.studentDataUrl);
+  }
+  ...
+```
