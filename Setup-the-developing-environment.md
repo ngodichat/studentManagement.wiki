@@ -57,7 +57,7 @@ https://github.com/ericmdantas/generator-ng-fullstack
 
 ### II. USING VS CODE (prefer option)
 Download VS Code from the following URL: https://code.visualstudio.com/docs/?dv=win
-
+Link to support creating custom snippets: https://codepen.io/mrmlnc/pen/GqrqPg
 
 
 1. To start a new project, type the following command: "ng new hello-world" to create a new Angular project.
