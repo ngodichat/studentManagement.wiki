@@ -5,7 +5,7 @@
 > https://github.com/bsspirit/nodejs-demo
 
 - Hello World application:
-+ Create a file name hello.js with the following content:
+Create a file name hello.js with the following content:
 ```
 const port = 8124;
 const host = "127.0.0.1";
@@ -24,7 +24,13 @@ server.listen(port, host, ()=>{
 > ls: list all files and folders in the current directory  
 > cd\\: to come back to the root directory
 
-## Connect to MySQL
-First, we need to install mysql and add mysql module to our project  
-> npm i --save mysql
+## Express Router
+* Is an application provided by expressjs to do all the routing stuff. It provides us with the routing APIs: use(), get(), param(), route().
+* Some examples of express router capabilities:
+  + basic routes
+  + site section routes
+  + route middleware
+  + route with parameters
+  + login routes
+*  
 
